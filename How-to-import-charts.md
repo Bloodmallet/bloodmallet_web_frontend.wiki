@@ -106,7 +106,7 @@ Valid input for [data_type]:
 > SimulationCraft fight style used for the data generation and therefore for the chart.
 
 Valid input for [fight_style]:
-- patchwerk - **default**
+- castingpatchwerk - **default**
 - hecticaddcleave
 
 ### Optional: data-conduit-rank="[rank]"
