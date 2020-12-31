@@ -52,6 +52,7 @@ Creates an identical chart to the minimal example above.
   data-fight-style="castingpatchwerk"
   data-conduit-rank="7"
   data-covenant="Kyrian"
+  data-renown="35"
   data-chart-mode="soulbinds"
   data-chart-engine="highcharts"
   data-tooltip-engine="wowhead"
@@ -61,6 +62,9 @@ Creates an identical chart to the minimal example above.
   data-font-color="#f8f9fa" 
   data-axis-color="#828282"
   data-language="en"
+  data-filter-itemlevels=""
+  data-filter-sources=""
+  data-filter-active-passive=""
 >Loading...</div>
 
 <script src="https://code.highcharts.com/highcharts.js"></script>
@@ -110,7 +114,7 @@ Valid input for [fight_style]:
 - hecticaddcleave
 
 ### Optional: data-conduit-rank="[rank]"
-> Determines what rank is assumed for `data-type="conduit"` charts.
+> Determines what rank is assumed for `data-type="conduit"` and `data-type="soul_binds"` charts.
 
 Valid input for [rank]:
 - 1
@@ -207,6 +211,37 @@ Valid input for [language]:
 Valid input for [style]:
 - absolute - **default**
 - relative
+
+## Filters
+### Trinkets
+Trinkets can be filtered with the following additions. Please note, that whatever you add to the filter will be REMOVED from the chart. An empty filter will let the chart show everything.
+
+You can list multiple elements per filter by separating them with `;`.
+
+#### data-filter-itemlevels="[itemlevels]"
+> Allows you to remove selected itemlevels from the chart.
+
+Examples for [itemlevels]:
+- 200
+- 203;204
+
+#### data-filter-active-passive="[active-passive]"
+> Allows you to remove all trinkets of that type.
+
+Valid input for [active-passive]:
+- active
+- passive
+
+#### data-filter-sources="[sources]"
+> Allows to remove trinkets of the selected source.
+
+Valid input for [sources]:
+- Calling
+- Dungeon
+- Profession
+- PvP
+- Raid
+- World Drop
 
 ## Getting data from bloodmallet.com
 Data is avilable via the importer described on this page.
