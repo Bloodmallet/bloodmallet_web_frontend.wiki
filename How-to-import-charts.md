@@ -141,6 +141,11 @@ Valid input for [covenant]:
 - Night Fae
 - Venthyr 
 
+### Optional: data-renown="[renown]"
+> Determines the renown level for `data-type="soul_binds"` in both modes. Only soulbind paths for that renown level will be used to calculate the top contenders.
+
+Valid input for [renown]: any number between and including 1-35
+
 ### Optional: data-chart-engine="[chart_engine]"
 > Chart lib you want to use to render the chart.
 
