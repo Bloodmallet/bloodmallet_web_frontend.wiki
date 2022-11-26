@@ -11,19 +11,6 @@ Please support the project using one of the following methods:
 - [Patreon](https://www.patreon.com/bloodmallet) 
 - [PayPal](https://www.paypal.me/bloodmallet)
 
-## Warning
-There are two different importers now. One for the current live data you find at [bloodmallet.com](https://bloodmallet.com) and another one for legacy information regarding Battle for Azeroth at [bfa.bloodmallet.com](https://bfa.bloodmallet.com). Therefore your script import determines what data you get. `js/bloodmallet_chart_import.min.js` as path stays identical.
-
-#### Live
-```html
-<script src="https://bloodmallet.com/js/bloodmallet_chart_import.min.js"></script>
-```
-
-#### Battle for Azeroth (BfA)
-```html
-<script src="https://bfa.bloodmallet.com/js/bloodmallet_chart_import.min.js"></script>
-```
-
 ## Minimal example
 Creates a `Casting Patchwerk` trinkets chart with data for elemental shamans.
 ```html
@@ -50,10 +37,8 @@ Creates an identical chart to the minimal example above.
   data-wow-spec="elemental" 
   data-type="trinkets"
   data-fight-style="castingpatchwerk"
-  data-conduit-rank="7"
-  data-covenant="Kyrian"
-  data-renown="35"
-  data-chart-mode="soulbinds"
+  data-talent-target-scaling-min-target-count="1"
+  data-talent-target-scaling-max-target-count="15"
   data-chart-engine="highcharts"
   data-tooltip-engine="wowhead"
   data-entries="7"
@@ -99,11 +84,11 @@ Examples for [wow_spec]:
 > Determines what data is loaded and therefore shown in the chart.
 
 Valid input for [data_type]:
-- legendaries
+- phials
+- potions
 - races
 - secondary_distributions
-- soul_binds
-- talents
+- talent_target_scaling
 - trinkets - **default**
 
 ### Optional: data-fight-style="[fight_style]"
@@ -111,40 +96,7 @@ Valid input for [data_type]:
 
 Valid input for [fight_style]:
 - castingpatchwerk - **default**
-- hecticaddcleave
-
-### Optional: data-conduit-rank="[rank]"
-> Determines what rank is assumed for `data-type="conduit"` and `data-type="soul_binds"` charts.
-
-Valid input for [rank]:
-- 1
-- 2
-- 3
-- 4
-- 5
-- 6
-- 7 - **default**
-
-### Optional: data-chart-mode="[mode]"
-> Determines the modus for `data-type="soul_binds"` charts.
-
-Valid input for [mode]:
-- soulbinds - **default**
-- nodes
-
-### Optional: data-covenant="[covenant]"
-> Determines the covenant for `data-type="soul_binds" data-chart-mode="nodes"` charts.
-
-Valid input for [covenant]:
-- Kyrian - **default**
-- Necrolord
-- Night Fae
-- Venthyr 
-
-### Optional: data-renown="[renown]"
-> Determines the renown level for `data-type="soul_binds"` in both modes. Only soulbind paths for that renown level will be used to calculate the top contenders.
-
-Valid input for [renown]: any number between and including 1-60
+- [working on something]
 
 ### Optional: data-chart-engine="[chart_engine]"
 > Chart lib you want to use to render the chart.
