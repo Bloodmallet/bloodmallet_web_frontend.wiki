@@ -200,6 +200,21 @@ Valid input for [sources]:
 - Raid
 - World Drop
 
+### Talent Target Scaling
+Talent target scaling can be filtered with the following additions.
+
+#### data-talent-target-scaling-min-target-count="[target_count]"
+> Removes data lower than `target_count`. Must be an int.
+
+Valid input for [target_count]:
+- 1 (**default**) to 15
+
+#### data-talent-target-scaling-max-target-count="[target_count]"
+> Removes data greater than `target_count`. Must be an int.
+
+Valid input for [target_count]:
+- 1 to 15 (**default**)
+
 ## Getting data from bloodmallet.com
 Data is avilable via the importer described on this page.
 
