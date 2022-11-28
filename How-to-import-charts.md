@@ -96,7 +96,8 @@ Valid input for [data_type]:
 
 Valid input for [fight_style]:
 - castingpatchwerk - **default**
-- [working on something]
+- castingpatchwerk3 (3 permanent targets)
+- castingpatchwerk5 (5 permanent targets)
 
 ### Optional: data-chart-engine="[chart_engine]"
 > Chart lib you want to use to render the chart.
