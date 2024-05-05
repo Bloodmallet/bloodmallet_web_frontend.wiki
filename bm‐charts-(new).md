@@ -166,20 +166,19 @@ Valid input for [bool]:
 - false - **default**
 
 
-## Trinkets
-### Filters
+## Trinket Configuration (optional)
 Trinkets can be filtered with the following additions. Please note, that whatever you add to the filter will be REMOVED from the chart. An empty filter will let the chart show everything.
 
 You can list multiple elements per filter by separating them with `;`.
 
-#### `data-filter-trinket-itemlevels="[itemlevels]"`
+### `data-filter-trinket-itemlevels="[itemlevels]"`
 Allows you to remove selected itemlevels from the chart.
 
 Examples for [itemlevels]:
 - 200
 - 203;204
 
-#### `data-filter-trinket-active-passive="[active-passive]"`
+### `data-filter-trinket-active-passive="[active-passive]"`
 Allows you to remove all trinkets of that type.
 
 Valid input for [active-passive]:
@@ -187,7 +186,7 @@ Valid input for [active-passive]:
 - passive
 - active;passive - nothing will be shown. Don't use this.
 
-#### `data-filter-trinket-sources="[sources]"`
+### `data-filter-trinket-sources="[sources]"`
 Allows to remove trinkets of the selected source.
 
 Valid input for [sources]:
@@ -198,16 +197,16 @@ Valid input for [sources]:
 - Raid
 - World Drop
 
-### Talent Target Scaling
+## Talent Target Scaling Configuration (optional)
 Talent target scaling can be filtered with the following additions.
 
-#### `data-talent-target-scaling-min-target-count="[target_count]"`
+### `data-talent-target-scaling-min-target-count="[target_count]"`
 Removes data lower than `target_count`. Must be an int.
 
 Valid input for [target_count]:
 - 1 (**default**) to 15
 
-#### `data-talent-target-scaling-max-target-count="[target_count]"`
+### `data-talent-target-scaling-max-target-count="[target_count]"`
 Removes data greater than `target_count`. Must be an int.
 
 Valid input for [target_count]:
