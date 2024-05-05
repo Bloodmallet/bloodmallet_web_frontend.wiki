@@ -144,14 +144,29 @@ Valid input for [bool]:
 - false
 
 ### Optional: `data-enable-subtitle="[bool]"`
+Enables/Disables generation of the chart subtitle.
 
-! continue here
-  data-enable-simc-subtitle="true"
-  data-enable-tooltips="true"
-  data-enable-legend="false"
+Valid input for [bool]:
+- true
+- false
 
-## Filters
-### Trinkets
+### Optional: `data-enable-tooltips="[bool]"`
+Enables/Disables generation of the bar tooltips.
+
+Valid input for [bool]:
+- true
+- false
+
+### Optional: `data-enable-legend="false"`
+Enables/Disables generation of the legend.
+
+Valid input for [bool]:
+- true
+- false
+
+
+## Trinkets
+### Filters
 Trinkets can be filtered with the following additions. Please note, that whatever you add to the filter will be REMOVED from the chart. An empty filter will let the chart show everything.
 
 You can list multiple elements per filter by separating them with `;`.
