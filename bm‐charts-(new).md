@@ -60,12 +60,12 @@ Creates an identical chart to the minimal example above. But showcases all avail
 ```
 
 
-## Configurations
+## Required General Configurations
 
-### Required: `class="bloodmallet_chart"`
+### `class="bloodmallet_chart"`
 The importer looks for elements with this css class and adds a chart to them dependening on configurations present in that element.
 
-### Required: `data-wow-class="[wow_class]"`
+### `data-wow-class="[wow_class]"`
 Valid input is any World of Warcraft class name in snake case (lower case and with underscores instead of spaces).
 
 Examples for [wow_class]:
@@ -75,7 +75,7 @@ Examples for [wow_class]:
 
 [wow_class] and [wow_spec] must be a valid combination.
 
-### Required: `data-wow-spec="[wow_spec]"`
+### `data-wow-spec="[wow_spec]"`
 Valid input is any World of Warcraft spec name in snake case (lower case and with underscores instead of spaces).
 
 Examples for [wow_spec]:
@@ -85,9 +85,10 @@ Examples for [wow_spec]:
 
 [wow_class] and [wow_spec] must be a valid combination.
 
----
 
-### Optional: `data-type="[data_type]"`
+## Optional General Configurations
+
+### `data-type="[data_type]"`
 Determines what data is loaded and therefore shown in the chart.
 
 Valid input for [data_type]:
@@ -99,7 +100,7 @@ Valid input for [data_type]:
 - trinkets - **default**
 - weapon_enchantments
 
-### Optional: `data-fight-style="[fight_style]"`
+### `data-fight-style="[fight_style]"`
 SimulationCraft fight style used for the data generation and therefore for the chart.
 
 Valid input for [fight_style]:
@@ -107,13 +108,13 @@ Valid input for [fight_style]:
 - castingpatchwerk3 - 3 permanent targets
 - castingpatchwerk5 - 5 permanent targets
 
-### Optional: `data-show-top="[number]"`
-> Determines the number of entries in the chart. 
+### `data-show-top="[number]"`
+Determines the number of entries in the chart. 
 
 Default: 5
 
-### Optional: `data-language="[language]"`
-> Set the language of the data names/links. The Title and Legend of the chart are currently not translated.
+### `data-language="[language]"`
+Set the language of the data names/links. The Title and Legend of the chart are currently not translated.
 
 Valid input for [language]:
 - cn - Chinese
@@ -126,8 +127,8 @@ Valid input for [language]:
 - pt - Portuguese
 - ru - Russian
 
-### Optional: `data-value-calculation="[style]"`
-> Determines how most of the charts present values.
+### `data-value-calculation="[style]"`
+Determines how most of the charts present values.
 
 Valid input for [style]:
 - absolute
@@ -136,28 +137,28 @@ Valid input for [style]:
 
 Default depends on the data-type.
 
-### Optional: `data-enable-title="[bool]"`
+### `data-enable-title="[bool]"`
 Enables/Disables generation of the chart title.
 
 Valid input for [bool]:
 - true
 - false
 
-### Optional: `data-enable-subtitle="[bool]"`
+### `data-enable-subtitle="[bool]"`
 Enables/Disables generation of the chart subtitle.
 
 Valid input for [bool]:
 - true
 - false
 
-### Optional: `data-enable-tooltips="[bool]"`
+### `data-enable-tooltips="[bool]"`
 Enables/Disables generation of the bar tooltips.
 
 Valid input for [bool]:
 - true
 - false
 
-### Optional: `data-enable-legend="false"`
+### `data-enable-legend="false"`
 Enables/Disables generation of the legend.
 
 Valid input for [bool]:
