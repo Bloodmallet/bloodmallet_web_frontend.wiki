@@ -141,29 +141,29 @@ Default depends on the data-type.
 Enables/Disables generation of the chart title.
 
 Valid input for [bool]:
-- true
+- true - **default**
 - false
 
 ### `data-enable-subtitle="[bool]"`
 Enables/Disables generation of the chart subtitle.
 
 Valid input for [bool]:
-- true
+- true - **default**
 - false
 
 ### `data-enable-tooltips="[bool]"`
 Enables/Disables generation of the bar tooltips.
 
 Valid input for [bool]:
-- true
+- true - **default**
 - false
 
-### `data-enable-legend="false"`
+### `data-enable-legend="[bool"`
 Enables/Disables generation of the legend.
 
 Valid input for [bool]:
 - true
-- false
+- false - **default**
 
 
 ## Trinkets
